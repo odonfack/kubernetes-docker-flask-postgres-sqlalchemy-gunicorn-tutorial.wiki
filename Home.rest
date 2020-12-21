@@ -1,0 +1,9 @@
+In this tutorial, we will be deploying our flask application which requires the database connection to Postgres. We will deploy two containers one for our flask application and one for Postgres.
+
+Consider the following simple application which we want to deploy.
+
+
+.
+├── app.py
+├── config.cfg
+└── requirements.txt
